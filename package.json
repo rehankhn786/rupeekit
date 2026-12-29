@@ -1,0 +1,23 @@
+{
+  "name": "rupeekit",
+  "version": "0.1.0",
+  "description": "Find and format Indian Rupee prices in text: lakh/crore commas, short L/Cr form, words and MRP discount",
+  "keywords": ["inr", "rupee", "india", "lakh", "crore", "currency", "price", "format"],
+  "license": "MIT",
+  "author": "Rehan Khan (https://github.com/rehankhn786)",
+  "homepage": "https://github.com/rehankhn786/rupeekit#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/rehankhn786/rupeekit.git" },
+  "bugs": "https://github.com/rehankhn786/rupeekit/issues",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": { "typescript": "^5.9.0" }
+}
